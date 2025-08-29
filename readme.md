@@ -58,7 +58,7 @@ ai-code-reviewer/
 
 #### 1. Clone the repository
 ```sh
-git clone https://github.com/yourusername/ai-code-reviewer.git
+git clone https://github.com/nitishk95/ai-code-reviewer.git
 cd ai-code-reviewer
 
 
